@@ -1,14 +1,17 @@
-# Open-Access Journal and Conference Target List for AI / Medical Informatics / Robotics Interns
+# Journals and conferences for student research
 
-Updated: 2026-06-06
+Start with the people you want to reach. Look through a few recent papers or posters with your mentor, then check the author guidelines for a venue that welcomes work like yours.
 
-Purpose: help interns select high-quality open-access papers to present, and identify realistic publication or poster targets for stronger rotation projects.
+- [AI, machine learning, and computational biology](#ai--machine-learning-journals)
+- [Medical informatics, clinical AI, and digital health](#medical-informatics--clinical-ai--digital-health-journals)
+- [Robotics](#robotics-journals)
+- [Conferences and poster opportunities](#conference-planning-calendar)
 
-Notes:
-- `Rank` is an approximate prestige / citation-weight ranking, not a strict impact-factor ranking.
-- `OA status` distinguishes fully open-access journals from hybrid journals where authors may choose open access.
-- Journal submissions are generally rolling unless otherwise noted.
-- Conference dates shift yearly; approximate dates should be re-checked before assigning submission work.
+The lists and calendar were compiled in June 2026. Some deadlines have passed. Confirm dates, fees, and eligibility with the venue before you plan a submission.
+
+Rank is a rough guide to journal visibility. OA means open access. Hybrid journals publish a mix of open-access and subscription articles.
+
+[Back to publishing your work](instructions.md#publish-your-work)
 
 ## AI / Machine Learning Journals
 

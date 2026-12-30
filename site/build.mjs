@@ -143,14 +143,14 @@ function contents(groups) {
 function guide() {
   const tokens = read('instructions.md')
   const groups = sections(tokens, 2)
-  const [, prompt, example, welcome] = tokens
-  const [question, followUp] = prompt.tokens[0].text.split('?')
-  const heading = escape(question + '?').replace('love to build?', '<em>love to build?</em>')
+  const [, prompt, intro] = tokens
+  const firstStep = groups.find(g => g.heading.name.startsWith('1. '))
+  const heading = escape(prompt.tokens[0].text).replace('love to build?', '<em>love to build?</em>')
   return `<section class="hero wrap">
     <div class="invitation">
       <p class="eyebrow">MIE &amp; BioNanomics</p>
       <h1>${heading}</h1>
-      <p class="intro">${escape(followUp.trim())}? Bring your own idea or join an open-source project with a mentor.</p>
+      <div class="intro">${render([intro])}</div>
     </div>
     <nav class="paths" aria-label="Explore projects by interest">
       <a href="projects.html#bionanomics">
@@ -162,18 +162,13 @@ function guide() {
         <img src="robotics.webp" width="960" height="640" alt="">
       </a>
     </nav>
-    <div class="actions"><a class="button primary" href="#${groups[1].heading.id}">${icon('book')}How to apply</a>
+    <div class="actions"><a class="button primary" href="#${firstStep.heading.id}">${icon('book')}How to apply</a>
     <a class="button" href="projects.html">${icon('grid')}All projects</a></div>
   </section>
   <div class="reading"><div class="wrap layout">
     ${contents(groups)}
     <article class="prose guide">
-      ${groups.map(({ heading, body }, index) => `<section>
-        ${render([heading])}
-        ${index === 0 ? render([welcome]) : ''}
-        ${index === 1 ? render([example]) : ''}
-        ${render(body)}
-      </section>`).join('')}
+      ${groups.map(({ heading, body }) => `<section>${render([heading, ...body])}</section>`).join('')}
     </article>
   </div></div>`
 }
@@ -279,7 +274,7 @@ for (const [font, style] of [['dm-sans','normal'], ['newsreader','italic']]) {
 }
 for (const [file, build, title, description] of [
   ['index.html', guide, 'Internships at MIE and BioNanomics',
-    'What would you love to build? Turn a question about biology, software, or medical informatics into a project with a mentor.'],
+    'Build an open-source project with a mentor, publish what you learn, and show future employers what you can do.'],
   ['projects.html', catalog, 'Explore internship projects',
     'Browse open-source projects in biology, lab automation, robotics, software development, and medical informatics.'],
   ['charter.html', charter, 'Plan your internship project',

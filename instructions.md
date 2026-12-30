@@ -1,10 +1,8 @@
 # Internships at MIE and BioNanomics
 
-**What would you love to build? Who would you like to help?**
+**What would you love to build?**
 
-You can start with either question. Maybe you want to build a video search tool. Maybe the senior who knows how to fix everything on your robotics team graduates in May. How will next year’s rookies find the right bit of advice in a hundred repair videos?
-
-We welcome undergraduate and graduate students who want to learn by doing. Before you apply, **explore your idea with AI, build a small prototype, and use what you learn to write a proposal.** We’re curious about the questions you asked and the decisions you made along the way.
+Who would you like to help? With a mentor, you’ll [contribute to open source](#what-you-can-expect) and [publish work you can show employers](#publish-your-work).
 
 [Copy the blank starter](working-backwards.md) · [Browse project ideas](README.md#project-ideas) · [Ask an early question](#ask-an-early-question) · [Apply](#5-send-us-your-charter)
 
@@ -12,7 +10,15 @@ We welcome undergraduate and graduate students who want to learn by doing. Befor
 
 ## What you can expect
 
-You’ll show work in progress to other interns and mentors, get feedback, and leave behind something another person can use or build on.
+We welcome undergraduate and graduate students who want to learn by doing. You’ll [work on an open-source project](README.md#getting-started) of your own or join an existing one. You might write code, create a research visualization, or improve a guide for the next student.
+
+- [Work out loud](#share-a-progress-update). Show what you tried while there’s still time for others to help.
+- [Practice clear communication](#give-a-short-demo). Explain the same idea to a teammate and to someone who will use it.
+- [Promote yourself and your work](#introduce-your-project). Tell people what you contributed, who it helps, and how to try it.
+- [Build your résumé](#show-employers-what-you-did). Give future employers a link that shows what you can do.
+- [Publish what you learn](#publish-your-work). Share a demo, guide, or article. For research projects, explore [journals and conferences for papers and posters](papers.md).
+
+### Mentorship and pay
 
 - **Unpaid internships** give you a chance to pursue an open-source idea you care about. You’ll get tutoring and mentorship as you learn new skills, review your progress, and decide what to try next.
 - **Paid internships** are limited. We consider strong projects that advance the work of Medical Informatics Engineering (MIE) or BioNanomics. That might mean making a clinician’s day easier, improving a research tool, or helping a robotics team. An idea you bring us can qualify, too.
@@ -20,6 +26,10 @@ You’ll show work in progress to other interns and mentors, get feedback, and l
 You’re welcome to ask about pay early. We’ll discuss terms before you commit. Older videos describe past arrangements.
 
 ## 1. Choose a starting point
+
+Before you apply, **explore your idea with AI, build a small prototype, and use what you learn to write a proposal.** We’re curious about the questions you asked and the decisions you made along the way.
+
+Start with something you want to build or someone you want to help. Maybe you want to build a video search tool. Maybe the senior who knows how to fix everything on your robotics team graduates in May. How will next year’s rookies find the right bit of advice in a hundred repair videos?
 
 Bring your own idea or build on a [project in the catalog](README.md#project-ideas). Start with [BioNanomics](README.md#bionanomics) for biology, bioinformatics, or lab automation. Try [MIE](README.md#mie) for software development or medical informatics.
 
@@ -53,7 +63,7 @@ Talk through the idea with an AI assistant. Share what you’ve observed, ask it
 
 **Save the conversation as you go.** We’d especially like to read the back-and-forth that shaped your idea. If you’re comfortable sharing it, link to the project conversation or paste a relevant exchange into your charter. Either way, explain one suggestion you tested, challenged, or discarded and why.
 
-Keep confidential information out of prompts and demos. Use fictional examples in place of patient data. Before sharing a conversation, remove personal details and unrelated messages.
+Keep confidential information out of prompts and demos. Before sharing a conversation, remove personal details and unrelated messages.
 
 ### Ask an early question
 
@@ -97,7 +107,51 @@ In your first interview, you’ll walk Doug Horner through the idea and your pro
 
 After acceptance, [email Bridgette](mailto:bburbrink@mieweb.com) to get started with onboarding. Keep using the same charter for progress notes and demos, with the newest entry first.
 
-At the end, we’ll meet to celebrate what you made and reflect on what you learned. Consider sharing a demo, writing a blog post, or exploring [journals and conferences for a paper or poster](papers.md).
+At the end, we’ll meet to celebrate what you made and reflect on what you learned. Bring a link to [the work you published](#publish-your-work) so the next intern can build on it.
+
+## Working in the open
+
+Work with your mentor to choose a public repository for your project. Use the README to explain who it helps and how to try it. If you’re [joining an existing project](README.md#getting-started), start with a small change and ask for feedback in a pull request.
+
+Interns work only with simulated patient data. We never give interns access to real protected health information (PHI).
+
+Your application and AI conversations can stay private. Leave personal details and confidential material out of public posts.
+
+### Share a progress update
+
+Pick one entry from your [progress log](working-backwards.md#progress-log). Post what you tried, what surprised you, and a question in a public project issue. Follow up when someone’s feedback changes your approach.
+
+> I linked three parts in a robot photo to repair clips. Our newest teammate found the wheel but missed the motor. Which part would you tap to fix a robot that won’t turn?
+
+### Give a short demo
+
+Show someone [your prototype](#3-build-a-small-prototype). Start with the task they care about. Then explain one decision to a teammate who might build on your work.
+
+- **For a new robotics student** — “Tap the wheel in this photo to see how to replace it.”
+- **For a teammate** — “I used a photo because new members could point to the part before they knew its name.”
+
+Ask each person what they’d try next. Their answers will tell you where your explanation needs work.
+
+### Introduce your project
+
+Turn your [draft announcement](working-backwards.md#press-release) into a short post for a student group, a professional profile, or the project blog. Name your role, credit collaborators, and link to a demo people can try. Let readers know what you’d like to work on next.
+
+> Our robotics team filmed the repairs. I built a photo guide so new members can find the right clip. I’d love to adapt it for other teams. Which repair would you add first?
+
+### Show employers what you did
+
+Choose one contribution for your résumé. Describe what you did, who benefited, and what you observed. Link to your pull request, demo, or poster so an employer can see the work behind your claim.
+
+Here are two examples. Use only results you can support.
+
+- Built a photo guide linking robot parts to repair videos and revised the labels after watching a new teammate try it.
+- Designed an interactive cell map that lets biology students compare predicted connections with published observations.
+
+### Publish your work
+
+Publish something another person can use, such as a documented tool, a narrated demo, or a write-up explaining how to read a research visualization. Include an example, credit the people who helped, and [link to the finished work from your résumé](#show-employers-what-you-did).
+
+If your project raises a research question, look through the [publication and conference list](papers.md) with your mentor. Pick an audience, read a recent paper or poster, and check the venue’s current guidelines. A formal submission is optional.
 
 ## Resources for your project
 
