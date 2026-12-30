@@ -63,7 +63,7 @@ Talk through the idea with an AI assistant. Share what you’ve observed, ask it
 
 **Save the conversation as you go.** We’d especially like to read the back-and-forth that shaped your idea. If you’re comfortable sharing it, link to the project conversation or paste a relevant exchange into your charter. Either way, explain one suggestion you tested, challenged, or discarded and why.
 
-Keep confidential information out of prompts and demos. Use fictional examples in place of patient data. Before sharing a conversation, remove personal details and unrelated messages.
+Keep confidential information out of prompts and demos. Before sharing a conversation, remove personal details and unrelated messages.
 
 ### Ask an early question
 
@@ -113,7 +113,9 @@ At the end, we’ll meet to celebrate what you made and reflect on what you lear
 
 Work with your mentor to choose a public repository for your project. Use the README to explain who it helps and how to try it. If you’re [joining an existing project](README.md#getting-started), start with a small change and ask for feedback in a pull request.
 
-Keep patient data, confidential material, and personal details out of public posts. Your application and AI conversations can stay private. If you’re unsure what you can share, ask your mentor.
+Interns work only with simulated patient data. We never give interns access to real protected health information (PHI).
+
+Your application and AI conversations can stay private. Leave personal details and confidential material out of public posts.
 
 ### Share a progress update
 
