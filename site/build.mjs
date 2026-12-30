@@ -87,7 +87,7 @@ function page(file, title, body) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Explore open-source internships at MIE and BioNanomics. Find a project, develop your own idea and prepare a charter with the application guide.">
 <meta name="theme-color" content="#ffffff">
-<title>${title} · MIE Internships</title>
+<title>${title} · MIE &amp; BioNanomics Internships</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="site.js" defer></script>
@@ -95,7 +95,7 @@ function page(file, title, body) {
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap bar">
-  <a class="brand" href="index.html"><img width="36" height="36" src="mark.svg" alt="">MIE Internships</a>
+  <a class="brand" href="index.html"><img width="36" height="36" src="mark.svg" alt="">Internships</a>
   <nav aria-label="Main">${navigation}</nav>
   <a class="button contact" href="mailto:${contact}">${icon('mail')}Email Bridgette</a>
 </div></header>
@@ -126,9 +126,13 @@ function guide() {
   return `<section class="hero wrap">
     <div><p class="eyebrow">MIE &amp; BioNanomics</p>
     <h1>${heading}</h1>
-    <p class="intro">${escape(followUp.trim())}? Bring your own idea or join an open-source project with a mentor at MIE or BioNanomics.</p>
+    <p class="intro">${escape(followUp.trim())}? Bring your own idea or join an open-source project with a mentor.</p>
+    <nav class="paths" aria-label="Explore projects by interest">
+      <a href="projects.html#bionanomics"><strong>BioNanomics</strong>Biology, bioinformatics &amp; lab automation</a>
+      <a href="projects.html#mie"><strong>MIE</strong>Software development &amp; medical informatics</a>
+    </nav>
     <div class="actions"><a class="button primary" href="#${groups[1].heading.id}">${icon('book')}How to apply</a>
-    <a class="button" href="projects.html">${icon('grid')}Explore projects</a></div></div>
+    <a class="button" href="projects.html">${icon('grid')}All projects</a></div></div>
     <img class="art" src="robotics.webp" width="1536" height="1024" alt="Two students working together on a small wheeled robot.">
   </section>
   <div class="reading"><div class="wrap layout">
@@ -175,14 +179,15 @@ function category({ heading, body }) {
 function catalog() {
   const groups = sections(read('README.md'), 2)
   const ideas = groups.find(g => g.heading.id === 'project-ideas')
+  const mie = groups.find(g => g.heading.id === 'mie')
   const categories = groups.filter(g => g.body.some(t => t.type === 'heading')).map(category)
-  const other = groups.filter(g => g !== ideas && !categories.some(c => c.heading === g.heading))
+  const other = groups.filter(g => g !== ideas && g !== mie && !categories.some(c => c.heading === g.heading))
   const total = categories.reduce((n, c) => n + c.count, 0)
   const options = categories.map(c => `<option value="${c.heading.id}">${escape(c.heading.name)} (${c.count})</option>`).join('')
   return `<div class="wrap">
     <div class="page-intro" id="project-ideas"><p class="eyebrow">Project catalog</p><h1>Explore projects</h1>
       ${render([ideas.body[0]])}
-      <p>Already have your own idea? <a href="index.html#2-work-backwards-with-ai">Work backwards from it.</a></p>
+      <p><a href="index.html#2-work-backwards-with-ai">Learn how to work backwards from your idea.</a></p>
     </div>
     <div class="layout catalog">
       <aside><div class="filters">
@@ -199,6 +204,7 @@ function catalog() {
       <div class="prose" id="catalog">
         <a class="back-to-filters" href="#filters" hidden>${icon('search')}Search projects</a>
         <p id="empty" hidden>No projects match. Try a different keyword or clear the filters.</p>
+        <section class="mie-intro">${render([mie.heading, ...mie.body.filter(t => t.type !== 'hr')])}</section>
         ${categories.map(c => c.html).join('')}
         <div id="contributing">${other.map(g => `<section>${render([g.heading, ...g.body.filter(t => t.type !== 'hr')])}</section>`).join('')}</div>
       </div>

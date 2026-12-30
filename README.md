@@ -1,4 +1,4 @@
-# MIE Intern Projects
+# MIE and BioNanomics intern projects
 
 What would you love to build, or who would you like to help? Bring your own idea to MIE or BioNanomics, or use one of the projects below as a starting point.
 
@@ -8,7 +8,7 @@ For [feedback on an early idea](instructions.md#ask-an-early-question) or [help 
 
 ## Project ideas
 
-Pick an area you’re curious about. As you browse, look for one change you’d like to make and someone who would benefit from it.
+Interested in biology or bioinformatics? Start with [BioNanomics](#bionanomics). For software development or medical informatics, explore [MIE](#mie). You’re welcome to combine interests or bring an idea of your own.
 
 - **Healthcare** — [Healthcare standards and interoperability](#healthcare-standards--interoperability) · [Data visualization](#data-visualization)
 - **Research and robotics** — [BioNanomics](#bionanomics) · [Robotics at The Refinery](#frc-first-robotics-competition-projects)
@@ -38,6 +38,15 @@ In addition to project-specific work, interns are encouraged to apply these impr
 - **GitHub Actions** — Audit existing CI/CD workflows for correctness and coverage. Add missing workflows for linting, testing, and build verification where none exist.
 - **UI standards compliance** — For any project with a front-end, review components against the [ui.mieweb.org](https://ui.mieweb.org/) design system. Flag or fix inconsistencies in spacing, typography, color, and component usage.
 - **os.mieweb.org integration** — Check whether the project is listed or linked from [os.mieweb.org](https://os.mieweb.org/) and open a PR to the [opensource-server](https://github.com/mieweb/opensource-server) if it should be.
+
+---
+
+## MIE
+
+At [Medical Informatics Engineering (MIE)](https://mieweb.org/), you can build tools for people who write software or deliver care.
+
+- **Software development** — Could you help a new contributor get their first app running? Explore [developer tools and APIs](#developer-tools--apis) or [core tools and platforms](#core-tools--platforms).
+- **Medical informatics** — What would help a clinician spot a change in a patient’s history? Explore [data visualization](#data-visualization) or [how health systems exchange information](#healthcare-standards--interoperability).
 
 ---
 
@@ -131,7 +140,7 @@ Storage and processing system for Pulse. Interns can improve storage integration
 
 ### [pulse](https://github.com/mieweb/pulse)
 **Language:** TypeScript | **Last push:** 2026-12-27  
-Secure institutional knowledge sharing through short-form video content. Interns can work on new features, fix UI bugs, improve the video upload/playback experience, write tests, or improve documentation.
+Try [Pulse Camera](https://mieweb.github.io/pulse/) to record and caption a short demo of your prototype. Interns can improve video uploads and playback, fix interface bugs, write tests, or improve the documentation.
 
 ### [pulseclip](https://github.com/mieweb/pulseclip)
 **Language:** TypeScript | **Last push:** 2026-10-26  
@@ -147,7 +156,7 @@ Pulse Cam — a desktop application for capturing video. Interns with interest i
 
 ### [timehuddle](https://github.com/mieweb/timehuddle)
 **Language:** TypeScript | **Last push:** 2026-12-26  
-A time/scheduling collaboration tool. Interns can add new scheduling features, improve the UI, write tests, or improve documentation.
+Working with others? Consider creating a project team in [TimeHuddle](https://huddle.os.mieweb.org/) to share progress. Interns can add scheduling features, improve the interface, write tests, or improve the documentation.
 
 ### [timeharbor-app](https://github.com/mieweb/timeharbor-app)
 **Language:** TypeScript | **Last push:** 2026-04-10  
@@ -433,7 +442,17 @@ A tool to write a uniform distribution of files to disk for testing and benchmar
 
 ## BioNanomics
 
-[BioNanomics](https://bionanomics.com/) is Indiana's first non-profit dedicated to biorobotics — a bio-makerspace where student interns and independent scientists perform synthetic biology research and develop automation for the wet lab. BioNanomics also operates **[The Refinery](https://bionanomics.com/projects#the-refinery)**, a community workshop and practice space that supports local FIRST Robotics Competition (FRC) teams. MIE is a proud collaborator and many MIEWeb interns have the opportunity to contribute to both the lab software and the robotics side.
+At [BioNanomics](https://bionanomics.com/), students work with scientists on biology, bioinformatics, and lab automation. This Indiana biorobotics nonprofit also runs [The Refinery](https://bionanomics.com/projects#the-refinery), a community workshop where you can [help local robotics teams](#frc-first-robotics-competition-projects). MIE interns can contribute to both the lab and the workshop.
+
+### Ideas from current research
+
+#### How certain is a cell’s wiring diagram?
+
+[Google DeepMind’s AlphaFold Kinome](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) predicts how proteins interact in cell signaling. Sketch a map that helps a biology student tell which connections scientists have observed and which are predictions. Ask a classmate which connections they trust most and why.
+
+#### What would change your mind?
+
+[Anthropic’s Claude Conjectures](https://www.anthropic.com/conjectures) offers hypotheses drawn from public biology data. Pick one that surprises you. Make a one-page guide for a journal club that shows the evidence, an alternative explanation, and a question you’d like the group to discuss.
 
 ### Lab & Automation Projects
 

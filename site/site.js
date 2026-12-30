@@ -29,6 +29,7 @@ function filterProjects() {
   })
   const update = () => {
     const words = field.value.trim().toLowerCase().split(/\s+/)
+    $('.mie-intro').hidden = !!(words[0] || area.value)
     let total = 0
     for (const {section, id, projects} of groups) {
       let matches = 0
@@ -58,9 +59,11 @@ function filterProjects() {
   field.addEventListener('input', browse)
   area.addEventListener('change', browse)
   $('#clear').addEventListener('click', () => { clear(); field.focus(); browse() })
+  // Following the same program link again won't trigger a hashchange.
+  for (const link of $$('#project-ideas a[href^="#"]')) link.addEventListener('click', clear)
   window.addEventListener('hashchange', () => {
     const target = document.getElementById(location.hash.slice(1))
-    if (target?.closest('.category')) {
+    if (target?.closest('.category, .mie-intro')) {
       clear()
       target.scrollIntoView()
     }
@@ -83,14 +86,14 @@ function enableCopy() {
         'text/html': new Blob([template.innerHTML], { type: 'text/html' }),
         'text/plain': new Blob([template.innerText], { type: 'text/plain' }),
       })])
-      status.textContent = 'Copied. Paste into your Google Doc.'
+      status.textContent = 'Template copied.'
     } catch {
       const range = document.createRange()
       range.selectNodeContents(template)
       const selection = window.getSelection()
       selection.removeAllRanges()
       selection.addRange(range)
-      status.textContent = 'Template selected. Use Copy on your device, then paste into your Google Doc.'
+      status.textContent = 'Template selected. Use Copy on your device.'
     }
   })
 }

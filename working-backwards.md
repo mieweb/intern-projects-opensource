@@ -1,6 +1,8 @@
 # Working backwards
 
-Copy the section below into a new Google Doc. Replace the prompts in brackets as you go. Start with the person you want to help. Come back to the proposal after you’ve tried a prototype.
+Copy the starter into a Google Doc or save it as a Markdown file in your Git repository. Both formats are welcome. Replace the prompts in brackets as you go. Start with the person you want to help. Come back to the proposal after you’ve tried a prototype.
+
+Using a public repository? Leave personal details and private links out of the file and send them to Bridgette by email.
 
 Email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) to [ask an early question](instructions.md#ask-an-early-question) or [submit your charter](instructions.md#5-send-us-your-charter).
 
@@ -10,7 +12,9 @@ Email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) 
 
 # [Project name] by [your name]
 
-[Email] · [Résumé] · [GitHub, LinkedIn, portfolio, or other relevant links] · [Introduction Short]
+[Introduction Short] · [GitHub, LinkedIn, portfolio, or other relevant links]
+
+[Email and résumé, or send these privately to Bridgette]
 
 ## Who I want to help
 

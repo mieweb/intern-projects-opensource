@@ -21,9 +21,13 @@ You’re welcome to ask about pay early. We’ll discuss terms before you commit
 
 ## 1. Choose a starting point
 
-Bring your own idea or build on a [project in the catalog](README.md#project-ideas). If you choose an existing project, tell us what **you** would change and why. If you’re starting with a research question, tell us what evidence would change your mind.
+Bring your own idea or build on a [project in the catalog](README.md#project-ideas). Start with [BioNanomics](README.md#bionanomics) for biology, bioinformatics, or lab automation. Try [MIE](README.md#mie) for software development or medical informatics.
 
-**Start one Google Doc.** Copy the [blank starter](working-backwards.md) into a new document. Title it with your name and project. We call this your **charter** or **tempo document**. Start with the first few prompts and fill in the rest as you go.
+If you choose an existing project, tell us what **you** would change and why. If you’re starting with a research question, tell us what evidence would change your mind.
+
+**Start your charter.** Copy the [blank starter](working-backwards.md) into a Google Doc or save it as a Markdown file in a Git repository. Either works. Fill in the first few prompts now and come back to the rest as you go. You may also hear us call this your *tempo document*.
+
+Working with others? Consider [creating a team in TimeHuddle](https://huddle.os.mieweb.org/) to share progress and ask for feedback. The [setup guide](https://mieweb.github.io/timehuddle/support.html#getting-started) shows how to invite teammates.
 
 Watch these introductions with your idea in mind.
 
@@ -63,7 +67,7 @@ Build just enough to test one part of your idea. A paper storyboard, a clickable
 
 Try it yourself. If you can, let someone else try it without coaching. Record what worked, what surprised you, and what you still need to test.
 
-Add two video links to your charter. A phone recording or screen recording is fine.
+Add two video links to your charter. Try [Pulse Camera](https://mieweb.github.io/pulse/) to record and caption your walkthrough on your phone, or use any recording tool you like.
 
 - **Introduction** — In a YouTube Short of about 60 seconds, tell us who you are, why you care about this idea, and what you want to learn.
 - **Prototype walkthrough** — In a second short video, show how someone would use your prototype and explain one decision you made.
@@ -78,7 +82,9 @@ For a catalog project, aim for 1–2 pages. For an original idea, use 2–4 page
 
 ## 5. Send us your charter
 
-Email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) with your project title and a link to your Google Doc. Say that you’re ready for an interview. Before sending, check that reviewers can open the document and its links.
+Email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) with your project title and a direct link to your charter in Google Docs or your Git repository. Say that you’re ready for an interview. Check that reviewers can open your charter and its links.
+
+If your repository is public, send your contact details, résumé, and any private links directly to Bridgette by email. You can leave them out of the public file.
 
 - [ ] Your name, contact information, résumé, and relevant profile links
 - [ ] Your introduction and prototype walkthrough
