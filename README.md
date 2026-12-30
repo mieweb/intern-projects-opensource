@@ -1,23 +1,28 @@
-# Introduction
-
-Before spending time exploring individual projects, we recommend starting with the [instructions](instructions.md) to get an overview of the program structure, expectations, and how to get started. The instructions also include helpful resources for learning Git, navigating GitHub, and understanding MIEWeb's open-source ecosystem.
-
-Pick a category that matches your interests:
-
-- **Engineering** — [Core Tools & Platforms](#core-tools--platforms) and [Developer Tools & APIs](#developer-tools--apis)
-- **Design, docs, or content** — [Documentation & Content](#documentation--content) and [Media & Video](#media--video)
-- **AI** — [AI & Automation](#ai--automation)
-- **Biotech & bioinformatics** — [BioNanomics](#bionanomics)
-
 # MIE Intern Projects
 
-Welcome to MIEWeb's open-source intern program! Below is a curated list of public repositories where interns can make meaningful contributions. Each project includes a brief description and suggested ways to get involved. Within each category, projects are ordered from most to least recently active.
+What would you love to build, or who would you like to help? Bring your own idea to MIE or BioNanomics, or use one of the projects below as a starting point.
+
+[Read the internship guide](instructions.md) · [Get the blank starter](working-backwards.md)
+
+For [feedback on an early idea](instructions.md#ask-an-early-question) or [help applying](instructions.md#5-send-us-your-charter), email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com).
+
+## Project ideas
+
+Pick an area you’re curious about. As you browse, look for one change you’d like to make and someone who would benefit from it.
+
+- **Healthcare** — [Healthcare standards and interoperability](#healthcare-standards--interoperability) · [Data visualization](#data-visualization)
+- **Research and robotics** — [BioNanomics](#bionanomics) · [Robotics at The Refinery](#frc-first-robotics-competition-projects)
+- **Design and communication** — [Documentation](#documentation--content) · [Media and video](#media--video) · [UI components](#ui--frontend-components)
+- **Engineering** — [Core tools](#core-tools--platforms) · [Developer tools and APIs](#developer-tools--apis) · [Infrastructure](#infrastructure--devops)
+- **AI** — [AI and automation](#ai--automation)
+
+Found an idea? [Explore it with AI](instructions.md#2-work-backwards-with-ai) and build a small prototype. You can [ask for feedback](instructions.md#ask-an-early-question) before you have a complete proposal.
 
 ---
 
-## Before You Start: Familiarize Yourself with MIEWeb Open Source
+## Tools for contributors
 
-Before diving into a project, spend some time with the MIEWeb open-source environment:
+When you’re ready to contribute to a repository, see [Getting Started](#getting-started) and explore these resources.
 
 - **[os.mieweb.org](https://os.mieweb.org/)** — The MIEWeb open-source portal. Explore the tools, services, and resources available to contributors.
 - **[opensource-server](https://github.com/mieweb/opensource-server)** — The source code behind `os.mieweb.org`. Understanding how the open-source server is structured will help you navigate the broader MIEWeb ecosystem.
@@ -38,7 +43,7 @@ In addition to project-specific work, interns are encouraged to apply these impr
 
 ## AI & Automation
 
-All AI-related projects are great opportunities to get involved with MIE's AI initiatives, including Ozwell.ai and other automation efforts. Interns can contribute to improving AI tooling, building new features, or enhancing documentation for these projects.  Any project you propose should include a clear path for how it could integrate with Ozwell.ai or other MIE AI systems in a meaningful way.
+If you’re proposing a project in this category, explain how it could work with Ozwell.ai or another MIE AI system. You could improve a tool, build a feature, or help others use it through better documentation.
 
 ### [ozwellai-api](https://github.com/mieweb/ozwellai-api)
 **Language:** TypeScript | **Last push:** 2026-12-10  
@@ -661,6 +666,8 @@ Remote serial ports over WiFi: Pico W to Raspberry Pi, with provisioning, auth, 
 
 ---
 ## Getting Started
+
+These steps are for contributing code or documentation. If you’re applying for an internship, follow the [application steps](instructions.md) instead.
 
 1. **Explore [os.mieweb.org](https://os.mieweb.org/)** — familiarize yourself with the MIEWeb open-source portal and its [source code](https://github.com/mieweb/opensource-server).
 2. **Review [ui.mieweb.org](https://ui.mieweb.org/)** — understand the UI component standards before touching any front-end code.

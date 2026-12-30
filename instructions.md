@@ -1,159 +1,104 @@
-# MIE Internship Master Document
+# Internships at MIE and BioNanomics
 
-## **READ ME\!\!\!\!**
+**What would you love to build? Who would you like to help?**
 
-The purpose of this document is to guide you through the beginning process of applying to MIE’s internship program. In this document you will find all the steps necessary with sufficient instructions. 
+You can start with either question. Maybe you want to build a video search tool. Maybe the senior who knows how to fix everything on your robotics team graduates in May. How will next year’s rookies find the right bit of advice in a hundred repair videos?
 
-If at any time you need assistance or request additional informations email Bridgette Burbrink   
-bburbrink@mieweb.com
+We welcome undergraduate and graduate students who want to learn by doing. Before you apply, **explore your idea with AI, build a small prototype, and use what you learn to write a proposal.** We’re curious about the questions you asked and the decisions you made along the way.
 
-### [**Step 1 \- Watch these two videos about Drew's Overview on the Program**](https://youtu.be/lBQUviKCadI?feature=shared)
+[Copy the blank starter](working-backwards.md) · [Browse project ideas](README.md#project-ideas) · [Ask an early question](#ask-an-early-question) · [Apply](#5-send-us-your-charter)
 
-[![][step1-drew-overview-video]](https://youtu.be/lBQUviKCadI?feature=shared)  
-[![][step1-program-short]](https://youtube.com/shorts/9n69HVDkcCg)
+**Your contact throughout the program is Bridgette Burbrink.** Email [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) even if an older video or slide lists a different contact.
 
-### [**Step 2 \- Watch Doug’s Advice to Developers**](https://youtu.be/VTup2Yr-rWE?si=d9xQihrUTQFtimKZ) 
+## What you can expect
 
-[GitHub Steps for all developers](https://docs.google.com/document/d/1eOiRSKnRU65waSIdZFXRESIZy2UUan8c3eWyZOcqrCg/edit?tab=t.0)
+You’ll show work in progress to other interns and mentors, get feedback, and leave behind something another person can use or build on.
 
-[Doug's Talk to Purdue Computer Science Students Talk Oct 2024](https://youtu.be/VTup2Yr-rWE?si=d9xQihrUTQFtimKZ)
+- **Unpaid internships** give you a chance to pursue an open-source idea you care about. You’ll get tutoring and mentorship as you learn new skills, review your progress, and decide what to try next.
+- **Paid internships** are limited. We consider strong projects that advance the work of Medical Informatics Engineering (MIE) or BioNanomics. That might mean making a clinician’s day easier, improving a research tool, or helping a robotics team. An idea you bring us can qualify, too.
 
-#### **Software Development Lifecycle (SDLC)**
+You’re welcome to ask about pay early. We’ll discuss terms before you commit. Older videos describe past arrangements.
 
-* [What's the difference between Agile and Scrum?](https://www.youtube.com/watch?v=tKFs2xQRRIE)  
-* [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE)
+## 1. Choose a starting point
 
-* Have you tried [agent mode](https://youtu.be/dutyOc_cAEU?si=JnyTEzSvKpQiUUcQ) yet?  
-* Also web agent mode  
-  * ![][web-agent-mode]  
-* Talk to Drew to get a opensource cloud account so you can deploy for free on server. Or make a free AWS account and host there so people could play.   
-* Make a GitHub action to test the build \-  [How GitHub Actions 10x my productivity](https://youtu.be/yfBtjLxn_6k?si=xFseUXTTg1i00okz)
+Bring your own idea or build on a [project in the catalog](README.md#project-ideas). If you choose an existing project, tell us what **you** would change and why. If you’re starting with a research question, tell us what evidence would change your mind.
 
-* [Slideshow to Doug’s advice to developers](https://docs.google.com/presentation/d/1_br4IKwpmofbui5rrWdZN177h5JzU7b5RmPXmMfyHYk/edit#slide=id.g12190294fe1_0_9)
+**Start one Google Doc.** Copy the [blank starter](working-backwards.md) into a new document. Title it with your name and project. We call this your **charter** or **tempo document**. Start with the first few prompts and fill in the rest as you go.
 
-### [**Step 3 Watch Doug's Video about Institutional Knowledge:**](https://youtu.be/hdgVFLdYYtI) 
+Watch these introductions with your idea in mind.
 
-### [**Step 4 \- Make a Youtube Short introducing yourself**](https://www.youtube.com/shorts/1zk6ODriCtw) 
+- See how past interns [shared their progress](https://youtu.be/lBQUviKCadI?t=318) and [what they built in 2025](https://youtube.com/shorts/9n69HVDkcCg).
+- [Doug’s talk to Purdue students](https://youtu.be/VTup2Yr-rWE) connects [what you love to serving others](https://www.youtube.com/watch?v=VTup2Yr-rWE&t=1477s). You can [follow along with the slides](https://docs.google.com/presentation/d/1_br4IKwpmofbui5rrWdZN177h5JzU7b5RmPXmMfyHYk/edit#slide=id.g12190294fe1_0_9).
+- [Doug’s guide to institutional knowledge](https://youtu.be/hdgVFLdYYtI) shows how to keep notes the next person can learn from, even when something fails.
 
-* [Example short](https://youtube.com/shorts/WiCamO-KYbY?si=2HIjRxgHst03iDGC):  
-  * This short is done by our very own video production specialist. It is a high level short and we do not expect yours to match the quality of hers.   
-  * Posting Youtube Short  
-    * In the next section you will learn about a charter/tempo document. Post your youtube in there. 
+## 2. Work backwards with AI
 
-[![][step4-youtube-short-example]](https://youtu.be/vuluo4Hamzk?si=w4hJXOyDF8My7ifP)
+Imagine your project is finished. What can someone do now that was hard yesterday? Write a short announcement for that person, as if you were launching today. This is your draft **press release**. Here’s one possible opening.
 
-### **Step 5 \- Set up a Charter/Tempo Document:**
+> Stuck at robotics practice? Now you can find the repair clip you need without scrolling through a hundred videos or calling a teammate who graduated last year.
 
-The terms Charter and Tempo document are interchangeable. [Here is an example of a charter document by a previous intern](https://docs.google.com/document/d/1z9LV0Y2fjtXCWDd5CTZiYoSR65m00xr71l4GSu5UvFs/edit?tab=t.0). As an applicant, your initial document will look different from his. The example provided is after he had completed the internship. You will not be required to have *all* the links he has nor the dates with timestamps but will be expected to follow the structure in the example. Here are the core takeaways for how to set up a charter document as a candidate applying for the program.  
+[Working backwards at MIE](https://docs.google.com/document/d/1zxa0Rgq56xGHOgY51DbZJVUlWMRh2pbd6AupVYI9IZc/edit) shows how that story becomes a design.
 
-Your charter document musts
+Talk through the idea with an AI assistant. Share what you’ve observed, ask it to challenge an assumption, and follow up when an answer misses something. Here’s how that might go for the robotics team.
 
-* Be a google doc   
-* [Working backwards at MIE](https://docs.google.com/document/d/1zxa0Rgq56xGHOgY51DbZJVUlWMRh2pbd6AupVYI9IZc/edit?usp=drivesdk)  
-* Links to your resume/github/linkedin/any other relevant links   
-* Appropriately titled with correct utilization of headers   
-* Your project proposal is required to be in your charter document. Don’t worry, a later section will inform you about the proposal. 
+> **Student** — How could a rookie find the right repair video in our team’s archive?
+>
+> **AI** — Tag each clip with the name of the part so they can search for it.
+>
+> **Student** — What if the rookie doesn’t know the part’s name? Could we try something with a photo before we tag a hundred videos?
 
-### **Step 6 \- Choose a project**
+**Save the conversation as you go.** We’d especially like to read the back-and-forth that shaped your idea. If you’re comfortable sharing it, link to the project conversation or paste a relevant exchange into your charter. Either way, explain one suggestion you tested, challenged, or discarded and why.
 
-You will choose a project from a pre-populated list we have made for you and you will work on that project for the entirety of your time as an MIE intern. After looking through the list, if you want to propose your own, that is okay too. We will require a longer project proposal to become familiar with your proposed project. The list of projects are at the bottom of this document. You will notice each project is linked to a section within this paper or linked out to another document. You will find more information regarding the project once you click on the respective links. [Here is the link to the list of projects](#project-ideas)
+Keep confidential information out of prompts and demos. Use fictional examples in place of patient data. Before sharing a conversation, remove personal details and unrelated messages.
 
-### **Step 7 \- Writing a Proposal**
+### Ask an early question
 
-Once you have found a project you desire to work on, you will then write a proposal. Below is an example of how the proposal must be structured. I have provided instructions within each section to hopefully provide clarity on the purpose of the section. This will need to be within your tempo document. Underneath a heading titled “Project Proposal”. If you select a project that we have populated for you, please keep your project proposal between 1-2 pages. If you propose your own project, please have it be 2-4 pages in length. 
+Already tried something and wondering whether it fits? Email [Bridgette Burbrink](mailto:bburbrink@mieweb.com) with your attempt and a specific question. A rough sketch or a few lines from your AI conversation are enough to start a discussion. You can ask before you finish your proposal.
 
-**Title of Project You are Working On**  
-Problem and Proposal | Your Name
+> I sketched a way to tap a part in a photo and see a repair clip. Would that be useful to [teams at The Refinery](README.md#frc-first-robotics-competition-projects)? Is there a volunteer I could ask about how rookies find help today?
 
-**Restating the Problem**
+## 3. Build a small prototype
 
-In this section you are going to be restating the problem of the project you are working on in your own words. This is a chance to describe your perspective on the problem. It allows us to see how you are conceptualizing the project.
+Build just enough to test one part of your idea. A paper storyboard, a clickable mockup, a small working demo, or a first experiment can do the job. For the robotics idea, try one photo with three parts that link to three clips. Can a new teammate find the right clip without knowing the part’s name?
 
-**Proposed Solution**
+Try it yourself. If you can, let someone else try it without coaching. Record what worked, what surprised you, and what you still need to test.
 
-Work backwards: [Working backwards at MIE](https://docs.google.com/document/d/1zxa0Rgq56xGHOgY51DbZJVUlWMRh2pbd6AupVYI9IZc/edit?usp=drivesdk)
+Add two video links to your charter. A phone recording or screen recording is fine.
 
-Now that you have restated the problem in your own language, how will you solve the problem? Write the press release and have a link to a **short for your wireframe**. 
+- **Introduction** — In a YouTube Short of about 60 seconds, tell us who you are, why you care about this idea, and what you want to learn.
+- **Prototype walkthrough** — In a second short video, show how someone would use your prototype and explain one decision you made.
 
-**Technologies**
+[How to record a Short](https://www.youtube.com/shorts/1zk6ODriCtw) · [Example software demo](https://youtube.com/shorts/WiCamO-KYbY) · [Behind the scenes of a demo](https://youtu.be/vuluo4Hamzk)
 
-What technology are you going to use in solving the problem? This means frameworks, languages, and maybe devices if your project requires the use of a device. Technical details 
+## 4. Write your project proposal
 
-* GitHub (gitea is acceptable to but this is about resume building too)  
-* GitHub Actions [W/ automated npm](https://youtube.com/shorts/jHC2_VMWNxU?si=m5S9TuIi6_KMpad0)  
-* Typescript or Python or Go (or if another language talk to us. Rust, C\#, Swift, Kotlin, and others are welcome but we will need to discuss why)  
-* Jupyter / Colab Notebooks  
-  * If you plan to use notebooks, they should be limited to experimentation only. The expectation is that you ultimately deliver a service or application that runs independently of a Jupyter notebook. We prefer that notebooks be used solely for prototyping or exploration, and that production work follows a proper SDLC with CI/CD workflows.  
+Use what you learned from the prototype to finish the [proposal section](working-backwards.md#project-proposal) in your charter. Revise the announcement if your idea changed. Explain what you’ll build first, what you’ll leave for later, which tools you’ll use, and how you’ll know it helped. Include a rough timeline, likely challenges, and where a mentor could help.
 
-**Anticipated Challenges**
+For a catalog project, aim for 1–2 pages. For an original idea, use 2–4 pages to give us the background we’d otherwise get from the project listing. You can refer back to earlier sections of your charter.
 
-Here you will discuss the potential issues you see emerging as you work on completing the project. Any challenges, hindrances, and issues you see coming up for you as your attempt to solve the problem.
+## 5. Send us your charter
 
-**Timeline: This is an example timeline from a previous project. The title of your stages and timeline will be different\!\!**
+Email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) with your project title and a link to your Google Doc. Say that you’re ready for an interview. Before sending, check that reviewers can open the document and its links.
 
-Briefly sketch a rough timeline of your progression. 
+- [ ] Your name, contact information, résumé, and relevant profile links
+- [ ] Your introduction and prototype walkthrough
+- [ ] Your draft announcement, what you learned with AI, and the exchange if you choose to share it
+- [ ] Your prototype, what you tried, and your proposal with a plan and timeline
 
-**Stage One: Research (2-3 weeks)**
+### What happens next
 
-**Stage Two: Package Development (4-5 weeks)**  
-[13 Advanced (but useful) Git Techniques and Shortcuts](https://youtu.be/ecK3EnyGD8o?si=45RHIDLphlraIDVL)
+In your first interview, you’ll walk Doug Horner through the idea and your prototype. He may ask you to research a question or try a different approach. Add the feedback, sources, and what changed to your charter. **Email Bridgette to request a follow-up** when you’re ready. It can take several rounds to shape a good project.
 
-**Stage Three: Documentation and Testing (3-4 Weeks)**  
-[How GitHub Actions 10x my productivity](https://youtu.be/yfBtjLxn_6k?si=HSKkhbum-fPmkHUf)
+After acceptance, [email Bridgette](mailto:bburbrink@mieweb.com) to get started with onboarding. Keep using the same charter for progress notes and demos, with the newest entry first.
 
-**Stage Four: Refinement and Publishing (2-3 Weeks)**
+At the end, we’ll meet to celebrate what you made and reflect on what you learned. Consider sharing a demo, writing a blog post, or exploring [journals and conferences for a paper or poster](papers.md).
 
-### 
+## Resources for your project
 
-### **Step 8 \- Filling Out Master Intern Spreadsheet** 
+Use these when they help with the work in front of you.
 
-Almost done, once you have completed all previous steps, you will be required to fill out column A-L with the appropriate information on the spreadsheet. Do not alter or fill out any columns after L.  If you are not an international student please ignore column K. In column C, we are asking for a very brief title description of your project. This spreadsheet has information about candidates, current, and past interns. If you are having some confusion, take note about what others have done. **This next detail is crucial. Once you have filled out the spreadsheet and posted a link to your charter document in column B Bridgette Burbrink will begin coordinating your initial interview. Bridgette will not reach out to you unless your charter document is linked in Column B.** [Here is the link to the spreadsheet. You will need to request edit access.](https://docs.google.com/spreadsheets/d/1oiyGk2z5VZPHzhw_t-nGfBovcYc3TvKr2tuBuIgk4ac/edit?gid=2082939238#gid=2082939238)
-
-### **Step 9 \- The Interview Process: Initial and Follow up** 
-
-**Initial Interview:**
-
-Okay so you’ve completed steps 1-8 and reached out to Bridgette, what follows is a series of interviews with Doug Horner our CEO. The initial interview is an opportunity for Doug to understand your skillset, strengths and weaknesses and to review your charter document and project proposal. More than likely Doug will require you to make changes to both your charter document and project. He will give you a list of instructions for changes or information you should go research and learn more about. The direction given by Doug becomes your path for continuing on in the application process. 
-
-**Follow Up Interview:**
-
-Alright, you’ve completed your first interview with Doug and he gave you tasks to complete and directions on adjustments to be made to your charter document. Once you do everything he has asked of you, Your first objective is to reach out to Bridgette Burbrink to ask for a follow up interview. **Bridgette will not chase you to schedule your follow up interview**. The responsibility is on you. Your follow up interview is an opportunity to demonstrate the changes you have made to your proposal and tempo document. **You should document your efforts in your tempo document.** For example, if you watched a youtube video about information Doug recommended, paste the link in your charter document with your takeaway from the video. Any websites you visit, or resources used need to be documented in your charter document. In this way, your information is localized and it allows you to demonstrate your effort to Doug in the meeting. It is not advised to show up to the follow up meeting without any documentation of the work you have put in. Show us, don’t tell us. 
-
-Now, in an ideal world, you make all the necessary corrections to your project and document and receive the green light of acceptance into the internship from Doug after your first follow up interview. This can happen and has happened but I want you to be aware that sometimes it takes a couple of tries of adjusting your proposal before Doug gives you the green light of acceptance. We want interns who are passionate about learning and do not get discouraged if they are asked to do more research before being brought on. In other words, it may take a couple of “follow up” interviews. Honestly, we do not reject many people who put the effort in, but getting paid for your time is dependent on your skills, project, and performance.   
- 
-
-* If you’re selected for the program, there are two paths: paid internship, unpaid internship  
-  * **Paid**: working on a project specific to medical informatics. Time spent working on a project will be paid on an hourly basis. Videos and training time should be done on your own time and not on the company time. MIE will pay for courses but not for the time to complete them. We limit the number of paid positions per year. To be selected for a paid internship position MIE must be confident in your ability to deliver your project. It’s possible and sometimes occurs where we ask people to switch over to an unpaid position if they are not making progress.  
-  * **Unpaid**: collaborating on a passion project that’s completely open source. Mentoring and learning is the goal. Developing a project you will want to demonstrate to a potential employer is the objective.   
-    * Projects could be as simple as making your own automation for your dorm room  
-    * Doing a robotics program  
-    * Research on our automated microscopes
-
-### **Step 10 \- Process After Acceptance**
-
-If you become accepted into our internship program the next step is to reach out to Bridgette Burbrink for more details about onboarding, time and attendance, pay etc. It is your responsibility to share the good news of your acceptance with Andrew. 
-
-### Ending the Internship
-
-The end of the internship is a time for reflection and celebration. We will have a final meeting with you to discuss your experience, what you learned, and how you can apply it moving forward. We will also celebrate your accomplishments and contributions to our projects.  We higly encourage you to write a blog post about your experience and share it on your social media platforms. This is a great way to showcase your work and the skills you have developed during your internship.  Also consider [writing a paper](papers.md) and submitting it to a journal or conference. This is a great way to share your work with the broader scientific community and can be a valuable addition to your resume.
-
-# Project ideas {#project-ideas}
-
-[Total List](https://github.com/orgs/mieweb/repositories?type=all&q=visibility%3Apublic+archived%3Afalse) | [Repo of OpenSource](https://github.com/mieweb/opensource-internships)
-
-For lab work go to this document:  
-![][bionanomics-program-overview]  
-[BioNanomics Internship Program Overview](https://docs.google.com/document/d/1P7yg92VVeASAZ7-08MTE3Wx-Qy_YYcAjlXXDXds42rk/edit?usp=drivesdk)
-
-The full list of MIEWeb open-source projects available for intern contributions is maintained in [README.md](README.md).
-
-
-[step1-drew-overview-video]: assets/instructions/step1-drew-overview-video.png
-
-[step1-program-short]: assets/instructions/step1-program-short.png
-
-[web-agent-mode]: assets/instructions/web-agent-mode.png
-
-[step4-youtube-short-example]: assets/instructions/step4-youtube-short-example.png
-
-[bionanomics-program-overview]: assets/instructions/bionanomics-program-overview.png
+- **More project ideas** — Explore [BioNanomics lab projects](https://docs.google.com/document/d/1P7yg92VVeASAZ7-08MTE3Wx-Qy_YYcAjlXXDXds42rk/edit?tab=t.0#heading=h.oy2afah385z4) or [MIE’s public repositories](https://github.com/orgs/mieweb/repositories?type=all&q=visibility%3Apublic+archived%3Afalse).
+- **Planning** — [Agile and Scrum](https://www.youtube.com/watch?v=tKFs2xQRRIE) and [Agile Product Ownership in a Nutshell](https://www.youtube.com/watch?v=502ILHjX9EE) cover priorities, feedback, and deciding what to leave out.
+- **Software** — Plan to use GitHub or Gitea and automated builds and tests. We generally use TypeScript, Python, or Go. Discuss other languages with us. Jupyter and Colab are useful for experiments. Your finished app or service should run independently of a notebook.
+- **Development workflow** — [GitHub steps for developers](https://docs.google.com/document/d/1eOiRSKnRU65waSIdZFXRESIZy2UUan8c3eWyZOcqrCg/edit?tab=t.0) · [Git techniques](https://youtu.be/ecK3EnyGD8o) · [Coding with an AI agent](https://youtu.be/dutyOc_cAEU) · [Testing with GitHub Actions](https://youtu.be/yfBtjLxn_6k) · [Publishing an npm package](https://youtube.com/shorts/jHC2_VMWNxU)
+- **Sharing your work** — Ask [Bridgette](mailto:bburbrink@mieweb.com) about hosting a demo on MIE’s open-source server. See the [contributor guide](README.md#getting-started) when you’re ready to work in a repository.
