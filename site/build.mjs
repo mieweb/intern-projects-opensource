@@ -75,8 +75,14 @@ const icons = {
 const icon = name => `<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">${icons[name]}</svg>`
 const nav = [['index.html', 'Internship guide'], ['projects.html', 'Projects'], ['charter.html', 'Charter template']]
 const github = 'https://github.com/mieweb/intern-projects-opensource'
+const siteURL = 'https://mieweb.github.io/intern-projects-opensource/'
+const siteName = 'MIE & BioNanomics Internships'
+const preview = 'internships.jpg'
+const previewAlt = 'A student looks through a microscope while two others work on a wheeled robot.'
 const contact = source('instructions.md').match(/mailto:([^\s)]+)/)[1]
-function page(file, title, body) {
+function page(file, title, description, body) {
+  const url = file === 'index.html' ? siteURL : siteURL + file
+  const pageTitle = file === 'index.html' ? title : title + ' · ' + siteName
   const navigation = nav.map(([url, label]) =>
     `<a href="${url}"${file === url ? ' aria-current="page"' : ''}>${label}</a>`
   ).join('')
@@ -85,9 +91,26 @@ function page(file, title, body) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore open-source internships at MIE and BioNanomics. Find a project, develop your own idea and prepare a charter with the application guide.">
+<title>${escape(pageTitle)}</title>
+<meta name="description" content="${escape(description)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${escape(siteName)}">
+<meta property="og:url" content="${url}">
+<meta property="og:title" content="${escape(title)}">
+<meta property="og:description" content="${escape(description)}">
+<meta property="og:image" content="${siteURL + preview}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${escape(previewAlt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escape(title)}">
+<meta name="twitter:description" content="${escape(description)}">
+<meta name="twitter:image" content="${siteURL + preview}">
+<meta name="twitter:image:alt" content="${escape(previewAlt)}">
 <meta name="theme-color" content="#ffffff">
-<title>${title} · MIE &amp; BioNanomics Internships</title>
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 <script src="site.js" defer></script>
@@ -124,16 +147,23 @@ function guide() {
   const [question, followUp] = prompt.tokens[0].text.split('?')
   const heading = escape(question + '?').replace('love to build?', '<em>love to build?</em>')
   return `<section class="hero wrap">
-    <div><p class="eyebrow">MIE &amp; BioNanomics</p>
-    <h1>${heading}</h1>
-    <p class="intro">${escape(followUp.trim())}? Bring your own idea or join an open-source project with a mentor.</p>
+    <div class="invitation">
+      <p class="eyebrow">MIE &amp; BioNanomics</p>
+      <h1>${heading}</h1>
+      <p class="intro">${escape(followUp.trim())}? Bring your own idea or join an open-source project with a mentor.</p>
+    </div>
     <nav class="paths" aria-label="Explore projects by interest">
-      <a href="projects.html#bionanomics"><strong>BioNanomics</strong>Biology, bioinformatics &amp; lab automation</a>
-      <a href="projects.html#mie"><strong>MIE</strong>Software development &amp; medical informatics</a>
+      <a href="projects.html#bionanomics">
+        <strong>BioNanomics</strong>Biology, bioinformatics &amp; lab automation
+        <img src="microscopy.webp" width="960" height="640" alt="">
+      </a>
+      <a href="projects.html#mie">
+        <strong>MIE</strong>Software development &amp; medical informatics
+        <img src="robotics.webp" width="960" height="640" alt="">
+      </a>
     </nav>
     <div class="actions"><a class="button primary" href="#${groups[1].heading.id}">${icon('book')}How to apply</a>
-    <a class="button" href="projects.html">${icon('grid')}All projects</a></div></div>
-    <img class="art" src="robotics.webp" width="1536" height="1024" alt="Two students working together on a small wheeled robot.">
+    <a class="button" href="projects.html">${icon('grid')}All projects</a></div>
   </section>
   <div class="reading"><div class="wrap layout">
     ${contents(groups)}
@@ -239,17 +269,24 @@ function papers() {
 
 rmSync('dist', { recursive: true, force: true })
 mkdirSync('dist')
-for (const file of ['style.css', 'site.js', 'mark.svg', 'robotics.webp']) install(file)
+for (const file of ['style.css', 'site.js', 'mark.svg', 'apple-touch-icon.png',
+  'microscopy.webp', 'robotics.webp', preview]) install(file)
 install('../assets/bnx-refinery.png', 'refinery.png')
 for (const [font, style] of [['dm-sans','normal'], ['newsreader','italic']]) {
   const dir = 'node_modules/@fontsource-variable/' + font
   install(`${dir}/files/${font}-latin-wght-${style}.woff2`, font + '.woff2')
   install(dir + '/LICENSE', font + '-license.txt')
 }
-for (const [file, name, build] of [
-  ['index.html','Internship guide',guide], ['projects.html','Project ideas',catalog],
-  ['charter.html','Charter template',charter], ['papers.html','Research resources',papers],
-]) writeFileSync('dist/' + file, page(file, name, build()))
+for (const [file, build, title, description] of [
+  ['index.html', guide, 'Internships at MIE and BioNanomics',
+    'What would you love to build? Turn a question about biology, software, or medical informatics into a project with a mentor.'],
+  ['projects.html', catalog, 'Explore internship projects',
+    'Browse open-source projects in biology, lab automation, robotics, software development, and medical informatics.'],
+  ['charter.html', charter, 'Plan your internship project',
+    'Start with the person you want to help. Copy the working backwards template into Google Docs or download it for your Git repository.'],
+  ['papers.html', papers, 'Journals and conferences for student research',
+    'Find a place to share your internship research as a paper, poster, or conference presentation.'],
+]) writeFileSync('dist/' + file, page(file, title, description, build()))
 
 // Check links in the generated HTML before uploading the Pages artifact.
 const assets = new Set(readdirSync('dist'))
