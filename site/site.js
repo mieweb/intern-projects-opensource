@@ -77,23 +77,30 @@ function filterProjects() {
 
 function enableCopy() {
   const button = $('#copy')
-  const template = $('#template')
+  const prompt = $('#ai-prompt')
+  const target = prompt || $('#template')
+  const label = prompt ? 'Prompt' : 'Template'
   const status = $('#copied')
   button.hidden = false
   button.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.write([new ClipboardItem({
-        'text/html': new Blob([template.innerHTML], { type: 'text/html' }),
-        'text/plain': new Blob([template.innerText], { type: 'text/plain' }),
-      })])
-      status.textContent = 'Template copied.'
+      if (prompt) {
+        await navigator.clipboard.writeText(prompt.textContent)
+      } else {
+        await navigator.clipboard.write([new ClipboardItem({
+          'text/html': new Blob([target.innerHTML], { type: 'text/html' }),
+          'text/plain': new Blob([target.innerText], { type: 'text/plain' }),
+        })])
+      }
+      status.textContent = label + ' copied.'
     } catch {
+      if (prompt) prompt.closest('details').open = true
       const range = document.createRange()
-      range.selectNodeContents(template)
+      range.selectNodeContents(target)
       const selection = window.getSelection()
       selection.removeAllRanges()
       selection.addRange(range)
-      status.textContent = 'Template selected. Use Copy on your device.'
+      status.textContent = label + ' selected. Use Copy on your device.'
     }
   })
 }

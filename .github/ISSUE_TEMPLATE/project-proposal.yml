@@ -8,6 +8,8 @@ body:
       value: |
         Teachers, professors, BioNanomics and MIE staff, and community members are welcome. Give your idea a short title above. A few sentences are enough.
 
+        Want help getting started? [Copy the AI interview prompt](https://mieweb.github.io/intern-projects-opensource/propose.html#develop-your-idea-with-ai) to draft your answers. Only the first two questions are required.
+
         **This ticket and your GitHub username will be public.** Leave out student names, private contact details, and confidential information. Use only simulated patient data.
 
         [Check existing proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+label%3Aproject-proposal) · [How review works](https://github.com/mieweb/intern-projects-opensource/blob/main/propose.md#how-review-works) · [Apply for an internship instead](https://mieweb.github.io/intern-projects-opensource/#1-choose-a-starting-point)
@@ -40,8 +42,22 @@ body:
   - type: textarea
     id: context
     attributes:
-      label: Is there anything else that could help?
-      description: Optional. Add public examples, a repository, or how you could answer questions or try an early version.
+      label: What else could help the intern?
+      description: Optional. Add public resources, existing projects, open questions, or ideas for what the intern could publish or demonstrate.
+  - type: textarea
+    id: customer
+    attributes:
+      label: Could you be the intern’s first customer?
+      description: Optional. Tell us how you could show the intern what you do today, try an early version, or give feedback. You can follow up here on GitHub.
+      placeholder: I could walk the intern through my lesson and try a demo with two sample photos.
+  - type: textarea
+    id: ai-conversation
+    attributes:
+      label: Would you share your AI conversation?
+      description: |
+        Optional. We’d love to see how your idea developed. Paste a question, the answer, and what you asked next, or link to a conversation.
+
+        **This ticket is public.** Check the entire shared conversation for student names, private details, and confidential information. If in doubt, share just a short excerpt with those details removed.
   - type: markdown
     attributes:
       value: |

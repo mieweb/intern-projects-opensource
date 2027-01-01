@@ -267,12 +267,31 @@ function charter() {
 
 function propose() {
   const tokens = read('propose.md')
-  const firstSection = tokens.findIndex(t => t.type === 'heading' && t.depth === 2)
+  const [ai, ...guide] = sections(tokens, 2)
+  const prompt = ai.body.find(t => t.type === 'code')
+  if (ai.heading.id !== 'develop-your-idea-with-ai' || !prompt?.text.trim()) {
+    throw new Error('Missing AI interview prompt in propose.md')
+  }
+  const index = ai.body.indexOf(prompt)
   return `<div class="wrap page-intro proposal-intro">
-    <p class="eyebrow">Community ideas</p>
-    ${render(tokens.slice(0, firstSection))}
+    <div>
+      <p class="eyebrow">Community ideas</p>
+      ${render(tokens.slice(0, tokens.indexOf(ai.heading)))}
+    </div>
+    <section class="prompt-panel">
+      ${render([ai.heading, ...ai.body.slice(0, index)])}
+      <div class="prompt-tools">
+        <button class="button" id="copy" hidden>${icon('copy')}Copy AI prompt</button>
+        <span role="status" id="copied"></span>
+        <details>
+          <summary>Read the prompt</summary>
+          <pre id="ai-prompt">${escape(prompt.text)}</pre>
+        </details>
+      </div>
+      ${render(ai.body.slice(index + 1))}
+    </section>
   </div>
-  ${readingLayout(sections(tokens, 2))}`
+  ${readingLayout(guide)}`
 }
 
 function papers() {
