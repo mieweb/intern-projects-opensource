@@ -9,6 +9,7 @@ const pages = {
   'README.md': 'projects.html',
   'working-backwards.md': 'charter.html',
   'papers.md': 'papers.html',
+  'propose.md': 'propose.html',
 }
 const source = name => readFileSync('../' + name, 'utf8')
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;')
@@ -80,6 +81,12 @@ const siteName = 'MIE & BioNanomics Internships'
 const preview = 'internships.jpg'
 const previewAlt = 'A student looks through a microscope while two others work on a wheeled robot.'
 const contact = source('instructions.md').match(/mailto:([^\s)]+)/)[1]
+const guideTokens = read('instructions.md')
+const proposalNotice = guideTokens.find(t =>
+  t.type === 'paragraph' && t.tokens.some(link => link.href === 'propose.md')
+)
+if (!proposalNotice) throw new Error('Missing project proposal link in instructions.md')
+const proposalLinks = render([proposalNotice])
 function page(file, title, description, body) {
   const url = file === 'index.html' ? siteURL : siteURL + file
   const pageTitle = file === 'index.html' ? title : title + ' · ' + siteName
@@ -140,10 +147,18 @@ function contents(groups) {
     </nav></div>`
 }
 
+function readingLayout(groups) {
+  return `<div class="wrap layout">
+    ${contents(groups)}
+    <article class="prose guide">
+      ${groups.map(({ heading, body }) => `<section>${render([heading, ...body])}</section>`).join('')}
+    </article>
+  </div>`
+}
+
 function guide() {
-  const tokens = read('instructions.md')
-  const groups = sections(tokens, 2)
-  const [, prompt, intro] = tokens
+  const groups = sections(guideTokens, 2)
+  const [, prompt, intro] = guideTokens
   const firstStep = groups.find(g => g.heading.name.startsWith('1. '))
   const heading = escape(prompt.tokens[0].text).replace('love to build?', '<em>love to build?</em>')
   return `<section class="hero wrap">
@@ -165,12 +180,8 @@ function guide() {
     <div class="actions"><a class="button primary" href="#${firstStep.heading.id}">${icon('book')}How to apply</a>
     <a class="button" href="projects.html">${icon('grid')}All projects</a></div>
   </section>
-  <div class="reading"><div class="wrap layout">
-    ${contents(groups)}
-    <article class="prose guide">
-      ${groups.map(({ heading, body }) => `<section>${render([heading, ...body])}</section>`).join('')}
-    </article>
-  </div></div>`
+  <aside class="wrap proposal-links">${proposalLinks}</aside>
+  <div class="reading">${readingLayout(groups)}</div>`
 }
 
 // The catalog uses linked level-three headings for most repos, and level-four
@@ -213,6 +224,7 @@ function catalog() {
     <div class="page-intro" id="project-ideas"><p class="eyebrow">Project catalog</p><h1>Explore projects</h1>
       ${render([ideas.body[0]])}
       <p><a href="index.html#2-work-backwards-with-ai">Learn how to work backwards from your idea.</a></p>
+      ${proposalLinks}
     </div>
     <div class="layout catalog">
       <aside><div class="filters">
@@ -255,6 +267,16 @@ function charter() {
     </div></div>`
 }
 
+function propose() {
+  const tokens = read('propose.md')
+  const firstSection = tokens.findIndex(t => t.type === 'heading' && t.depth === 2)
+  return `<div class="wrap page-intro proposal-intro">
+    <p class="eyebrow">Community ideas</p>
+    ${render(tokens.slice(0, firstSection))}
+  </div>
+  ${readingLayout(sections(tokens, 2))}`
+}
+
 function papers() {
   const tokens = read('papers.md')
   return `<article class="wrap prose papers"><div class="page-intro">
@@ -281,6 +303,8 @@ for (const [file, build, title, description] of [
     'Start with the person you want to help. Copy the working backwards template into Google Docs or download it for your Git repository.'],
   ['papers.html', papers, 'Journals and conferences for student research',
     'Find a place to share your internship research as a paper, poster, or conference presentation.'],
+  ['propose.html', propose, 'Propose an intern project',
+    'Share a project idea with BioNanomics or MIE, follow its public review, and see how accepted ideas reach the catalog.'],
 ]) writeFileSync('dist/' + file, page(file, title, description, build()))
 
 // Check links in the generated HTML before uploading the Pages artifact.

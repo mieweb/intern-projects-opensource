@@ -1,0 +1,48 @@
+name: Propose an intern project
+description: Suggest a project for an intern at BioNanomics, MIE, or both.
+title: "[Project] "
+labels: ["project-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teachers, professors, BioNanomics and MIE staff, and community members are welcome. Give your idea a short title above. A few sentences are enough.
+
+        **This ticket and your GitHub username will be public.** Leave out student names, private contact details, and confidential information. Use only simulated patient data.
+
+        [Check existing proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+label%3Aproject-proposal) · [How review works](https://github.com/mieweb/intern-projects-opensource/blob/main/propose.md#how-review-works) · [Apply for an internship instead](https://mieweb.github.io/intern-projects-opensource/#1-choose-a-starting-point)
+  - type: textarea
+    id: problem
+    attributes:
+      label: Who needs help, and what gets in their way?
+      description: Describe one situation you have seen in a classroom, lab, workplace, or community.
+      placeholder: My biology students struggle to tell how large a cell is when two microscope photos use different magnifications.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a useful first result look like?
+      description: What could someone do if the project worked? A technical plan is optional.
+      placeholder: Students could compare two sample images at the same scale and explain which cell is larger.
+    validations:
+      required: true
+  - type: dropdown
+    id: program
+    attributes:
+      label: Where might this fit?
+      options:
+        - Not sure yet
+        - BioNanomics
+        - MIE
+        - Both
+      default: 0
+  - type: textarea
+    id: context
+    attributes:
+      label: Is there anything else that could help?
+      description: Optional. Add public examples, a repository, or how you could answer questions or try an early version.
+  - type: markdown
+    attributes:
+      value: |
+        Select **Create** to submit your proposal for review. Check this ticket for questions and the decision. Our website agent publishes accepted proposals in the [project catalog](https://mieweb.github.io/intern-projects-opensource/projects.html).

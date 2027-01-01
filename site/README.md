@@ -1,6 +1,16 @@
 # Internship site
 
-The public [internship guide](https://mieweb.github.io/intern-projects-opensource/) is built from the repository’s Markdown. Edit the guide in `instructions.md`, the project catalog in the root `README.md`, the blank charter in `working-backwards.md`, and research resources in `papers.md`. Keep the divider above the blank charter so the copy button and download exclude the instructions.
+The public [internship guide](https://mieweb.github.io/intern-projects-opensource/) is built from the repository’s Markdown. Edit the guide in `instructions.md`, the project catalog in the root `README.md`, the blank charter in `working-backwards.md`, research resources in `papers.md`, and the proposal guide in `propose.md`. Keep the divider above the blank charter so the copy button and download exclude the instructions.
+
+## Reviewing and publishing project proposals
+
+1. **Intake.** The [public instructions](../propose.md) link to the [GitHub issue form](../.github/ISSUE_TEMPLATE/project-proposal.yml). The form applies `project-proposal`. Check the [open proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+is%3Aopen+label%3Aproject-proposal) for new ideas. GitHub reads issue forms from the default branch.
+2. **Review.** Ask a reviewer familiar with the relevant program to discuss the intended user, feasible first result, and open-source fit in the ticket. Request revisions there. If declining or combining proposals, explain why and link any related ticket before closing.
+3. **Acceptance.** A maintainer records the approved title, public summary, program, and first contribution in a comment and adds `accepted`. If the scope changes, remove `accepted` and review the changes before publication.
+4. **Publication.** The website agent uses the [accepted proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+is%3Aopen+label%3Aproject-proposal+label%3Aaccepted). Check both labels and use the maintainer’s approved text. Add or update an entry in the [root README](../README.md#project-ideas) and link back to the ticket. Choose an existing subject category such as `## Developer Tools & APIs` or `## BioNanomics`. Reserve `## MIE` and `## Project ideas` for navigation. For an idea without a repository, use a level-four heading like the [BioNanomics examples](../README.md#ideas-from-current-research).
+5. **Verification.** Build the site as described below. Find the listing by title in search and check its ticket link. Once the updated catalog is live, link the listing in the ticket and close it.
+
+The labels identify the handoff to the website agent. The workflows here build Pages from `main` and refresh eligible repositories weekly. Neither workflow publishes issue text directly.
 
 ## Preview locally
 
@@ -12,7 +22,7 @@ npm run build
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-Open [the local preview](http://127.0.0.1:8000/) and rebuild after edits. The build writes only the four HTML pages, downloadable blank charter, assets, and font licenses to `dist/`. GitHub Actions builds pull requests for validation. It publishes from `main` after a push or a successful scheduled catalog refresh. To republish manually, run **Publish internship guide** on `main`.
+Open [the local preview](http://127.0.0.1:8000/) and rebuild after edits. The build writes the HTML pages, downloadable blank charter, assets, and font licenses to `dist/`. GitHub Actions builds pull requests for validation. It publishes from `main` after a push or a successful scheduled catalog refresh. To republish manually, run **Publish internship guide** on `main`.
 
 The site uses local copies of DM Sans and Newsreader from Fontsource under the SIL Open Font License. Search, filters, and copying the template run in the browser. The site does not collect application data.
 

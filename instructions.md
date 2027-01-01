@@ -6,6 +6,8 @@ Who would you like to help? With a mentor, you’ll [contribute to open source](
 
 [Copy the blank starter](working-backwards.md) · [Browse project ideas](README.md#project-ideas) · [Ask an early question](#ask-an-early-question) · [Apply](#5-send-us-your-charter)
 
+Teachers, professors, staff, and community members can [propose a project for an intern](propose.md) or [view the catalog source on GitHub](https://github.com/mieweb/intern-projects-opensource/blob/main/README.md#project-ideas).
+
 **Your contact throughout the program is Bridgette Burbrink.** Email [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com) even if an older video or slide lists a different contact.
 
 ## What you can expect
