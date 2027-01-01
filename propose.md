@@ -6,7 +6,7 @@ Sign in to GitHub to open a ticket, called an *issue*. **Your username and propo
 
 Need help with GitHub? [Email Bridgette](mailto:bburbrink@mieweb.com). Applying for an internship? [Use the student guide](instructions.md#1-choose-a-starting-point) without opening a ticket.
 
-- [Open a proposal ticket](https://github.com/mieweb/intern-projects-opensource/issues/new?template=project-proposal.yml)
+- [Submit a project ticket](https://github.com/mieweb/intern-projects-opensource/issues/new?template=project-proposal.yml)
 - [Browse public proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+label%3Aproject-proposal)
 
 ## What to include

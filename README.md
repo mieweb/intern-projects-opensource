@@ -4,7 +4,7 @@ What would you love to build, or who would you like to help? Bring your own idea
 
 [Visit the internship site](https://mieweb.github.io/intern-projects-opensource/) · [Read the guide on GitHub](instructions.md) · [Get the blank starter](working-backwards.md)
 
-Teachers, professors, BioNanomics and MIE staff, and community members are invited to [propose a project for an intern](propose.md).
+**Have a project for an intern?** Teachers, professors, BioNanomics and MIE staff, and community members can [submit a project ticket](https://github.com/mieweb/intern-projects-opensource/issues/new?template=project-proposal.yml). [See how public proposals are reviewed](propose.md).
 
 For [feedback on an early idea](instructions.md#ask-an-early-question) or [help applying](instructions.md#5-send-us-your-charter), email Bridgette Burbrink at [bburbrink@mieweb.com](mailto:bburbrink@mieweb.com).
 

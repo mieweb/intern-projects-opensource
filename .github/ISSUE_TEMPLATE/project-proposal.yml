@@ -1,5 +1,5 @@
-name: Propose an intern project
-description: Suggest a project for an intern at BioNanomics, MIE, or both.
+name: Submit a project ticket
+description: Propose an intern project for BioNanomics, MIE, or both.
 title: "[Project] "
 labels: ["project-proposal"]
 body:

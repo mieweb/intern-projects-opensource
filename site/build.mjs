@@ -82,11 +82,9 @@ const preview = 'internships.jpg'
 const previewAlt = 'A student looks through a microscope while two others work on a wheeled robot.'
 const contact = source('instructions.md').match(/mailto:([^\s)]+)/)[1]
 const guideTokens = read('instructions.md')
-const proposalNotice = guideTokens.find(t =>
-  t.type === 'paragraph' && t.tokens.some(link => link.href === 'propose.md')
-)
-if (!proposalNotice) throw new Error('Missing project proposal link in instructions.md')
-const proposalLinks = render([proposalNotice])
+const proposalList = guideTokens.findIndex(t => t.type === 'list' && t.raw.includes('](propose.md)'))
+if (proposalList < 1) throw new Error('Missing project proposal links in instructions.md')
+const proposalLinks = render(guideTokens.slice(proposalList - 1, proposalList + 1))
 function page(file, title, description, body) {
   const url = file === 'index.html' ? siteURL : siteURL + file
   const pageTitle = file === 'index.html' ? title : title + ' · ' + siteName
@@ -224,7 +222,7 @@ function catalog() {
     <div class="page-intro" id="project-ideas"><p class="eyebrow">Project catalog</p><h1>Explore projects</h1>
       ${render([ideas.body[0]])}
       <p><a href="index.html#2-work-backwards-with-ai">Learn how to work backwards from your idea.</a></p>
-      ${proposalLinks}
+      <aside class="proposal-links">${proposalLinks}</aside>
     </div>
     <div class="layout catalog">
       <aside><div class="filters">
@@ -311,6 +309,12 @@ for (const [file, build, title, description] of [
 const assets = new Set(readdirSync('dist'))
 const html = Object.fromEntries(Object.values(pages).map(file =>
   [file, readFileSync('dist/' + file, 'utf8')]))
+const form = 'project-proposal.yml'
+const ticketURL = `${github}/issues/new?template=${form}`
+if (!readdirSync('../.github/ISSUE_TEMPLATE').includes(form)) throw new Error('Missing issue form: ' + form)
+for (const file of ['index.html', 'projects.html', 'propose.html']) {
+  if (!html[file].includes(`href="${ticketURL}"`)) throw new Error('Missing project ticket link in ' + file)
+}
 for (const [file, markup] of Object.entries(html)) {
   const ids = [...markup.matchAll(/\bid="([^"]+)"/g)].map(m => m[1])
   if (new Set(ids).size !== ids.length) throw new Error('Duplicate ID in ' + file)
