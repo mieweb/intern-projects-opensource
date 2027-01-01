@@ -4,6 +4,8 @@ The public [internship guide](https://mieweb.github.io/intern-projects-opensourc
 
 ## Reviewing and publishing project proposals
 
+Edit the AI interview prompt in the fenced text block under [Develop your idea with AI](../propose.md#develop-your-idea-with-ai). The site copies that block as plain text. Keep its questions aligned with the GitHub form and preserve the heading so the form links back to the prompt.
+
 1. **Intake.** The [public instructions](../propose.md) link to the [GitHub issue form](../.github/ISSUE_TEMPLATE/project-proposal.yml). The form applies `project-proposal`. Check the [open proposals](https://github.com/mieweb/intern-projects-opensource/issues?q=is%3Aissue+is%3Aopen+label%3Aproject-proposal) for new ideas. GitHub reads issue forms from the default branch.
 2. **Review.** Ask a reviewer familiar with the relevant program to discuss the intended user, feasible first result, and open-source fit in the ticket. Request revisions there. If declining or combining proposals, explain why and link any related ticket before closing.
 3. **Acceptance.** A maintainer records the approved title, public summary, program, and first contribution in a comment and adds `accepted`. If the scope changes, remove `accepted` and review the changes before publication.
