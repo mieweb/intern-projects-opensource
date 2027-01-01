@@ -54,15 +54,15 @@ h3, h4 { font-size: 1.4rem; line-height: 1.3; letter-spacing: -0.025em }
   content: ""; height: 3px; background: currentColor; position: absolute;
   inset: auto 0 -.58rem; border-radius: 6px;
 }
-.button {
+.button, :is(.proposal-intro, .proposal-links) li:first-child a {
   width: fit-content; justify-content: center; gap: .57rem; border: 1px solid #bdc9df;
   background: white; color: var(--navy); padding: .78rem 1.27rem; font-weight: 670;
   line-height: 1.4; border-radius: .58rem; transition: background .15s, border-color .15s;
 }
 .button:hover { background: var(--pale); color: var(--blue); border-color: var(--blue) }
 .contact { padding: .65rem 1rem; font-size: .94rem }
-.button.primary { color: white; background: var(--blue); border-color: var(--blue) }
-.button.primary:hover { background: #163899 }
+.button.primary, :is(.proposal-intro, .proposal-links) li:first-child a { color: white; background: var(--blue); border-color: var(--blue) }
+.button.primary:hover, :is(.proposal-intro, .proposal-links) li:first-child a:hover { background: #163899 }
 .actions { flex-wrap: wrap; gap: .8rem; margin-top: 1.85rem }
 .eyebrow {
   display: flex; align-items: center; gap: .65rem; color: var(--teal);
@@ -96,6 +96,13 @@ h3, h4 { font-size: 1.4rem; line-height: 1.3; letter-spacing: -0.025em }
 .paths a:first-child strong { color: var(--teal) }
 .paths a:hover strong { text-decoration-thickness: 2px }
 .paths img { width: 100%; margin-top: auto; padding-top: 1rem }
+.proposal-links { border-top: 1px solid var(--line); padding-block: 1.4rem }
+.proposal-links.wrap { text-align: center }
+.proposal-links.wrap ul { justify-content: center }
+.page-intro .proposal-links { margin-top: 1.6rem; padding-bottom: 0 }
+.page-intro .proposal-links p { margin-top: 0 }
+:is(.proposal-intro, .proposal-links) ul { display: flex; align-items: center; flex-wrap: wrap; gap: .9rem 1.5rem; list-style: none; padding: 0; margin-top: 1rem }
+:is(.proposal-intro, .proposal-links) li:first-child a { display: inline-block; text-decoration: none }
 .reading { border-block: 1px solid var(--line); background: #f7f9fc }
 .layout { display: grid; grid-template-columns: minmax(15rem, 25%) minmax(0, 47rem); gap: 7%; padding-block: 3.6rem 6rem }
 .guide-nav nav, .filters { position: sticky; top: calc(var(--top) + .75rem); max-height: calc(100vh - var(--top) - 1rem); overflow-y: auto; padding: .3rem }
